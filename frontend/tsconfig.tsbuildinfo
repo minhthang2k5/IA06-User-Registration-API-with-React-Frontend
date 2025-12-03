@@ -1,0 +1,1 @@
+{"root":["./src/env.d.ts","./src/main.tsx","./src/routes.tsx","./src/api/client.ts","./src/api/user.ts","./src/components/layout/applayout.tsx","./src/components/layout/navigation.tsx","./src/hooks/useregisteruser.ts","./src/pages/homepage.tsx","./src/pages/loginpage.tsx","./src/pages/registerpage.tsx"],"version":"5.9.3"}
